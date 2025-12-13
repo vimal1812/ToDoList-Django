@@ -1,0 +1,46 @@
+{% load static %}
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="{% static 'css/index.css' %}" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Font Awesome 5 Brands:wght@400&display=swap" />
+</head>
+<body>
+    <div class="signup-login">
+        <div class="signup-box">
+            <form method="post">
+                {% csrf_token %}
+                <div class="heading">Login</div>
+                <div class="line">
+                </div>
+                <div class="field">
+                    <b>Username</b>
+                    <input type="text" required class="inp" name="fnm" placeholder="Enter your username">
+                </div>
+                <!-- <div class="field">
+                    <b>Email</b>
+                    <input type="email" required class="inp" name="email" placeholder="Enter your Email-ID">
+                </div> -->
+                <div class="field">
+                    <b>Password</b>
+                    <input type="password" required class="inp" name="pwd" placeholder="Enter your Password">
+                </div>
+                <div class="feild">
+                    <input type="submit" class="submit-button" value="login">
+                </div>
+            </form>
+            <!-- <div class="field">
+                    <b style="margin-left: 130px;">Already Have an account?</b>
+                    <br>
+                    <a href="/login" class="anc"></a>
+                </div> -->
+        </div>
+    </div>
+</body>
+</html>
